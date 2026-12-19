@@ -229,6 +229,7 @@ footer {
         gap: 15px;
     }
 }
+    
 /* Topographic homepage background */
 .hero {
     background-image:
@@ -244,6 +245,59 @@ footer {
     background-position: center;
     background-repeat: no-repeat;
 }
+
+/* Technical Competencies */
+
+.competencies {
+    margin-top: 40px;
+}
+
+.competencies h4 {
+    color: #a8c7b4;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.skill-card {
+    background: #142229;
+    border: 1px solid #30403f;
+    border-radius: 8px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    border-color: #a8c7b4;
+    transform: translateY(-3px);
+}
+
+.skill-card h3 {
+    color: #a8c7b4;
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+.skill-card p {
+    font-size: 14px;
+    color: #c5d2cd;
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 </style>
 </head>
 
@@ -389,6 +443,47 @@ footer {
         </div>
 
     </div>
+
+<div class="competencies">
+    <h4>Technical Competencies</h4>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Geospatial Software &amp; Programming</h3>
+            <p>ArcGIS Pro</p>
+            <p>ArcGIS Online</p>
+            <p>QGIS</p>
+            <p>Google Earth Engine</p>
+            <p>Python</p>
+        </div>
+        
+        <div class="skill-card">
+            <h3>Spatial Analysis</h3>
+            <p>Buffer &amp; Proximity Analysis</p>
+            <p>Spatial Statistics</p>
+            <p>Geoprocessing</p>
+            <p>Spatial Digitization</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Remote Sensing</h3>
+            <p>Satellite Imagery Analysis</p>
+            <p>Spectral Indices</p>
+            <p>Temporal Change Analysis</p>
+            <p>Image Classification</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web GIS &amp; Cartography</h3>
+            <p>ArcGIS Experience Builder</p>
+            <p>ArcGIS StoryMaps</p>
+            <p>Interactive Web Mapping</p>
+            <p>Cartographic Design</p>
+        </div>
+
+    </div>
+</div>
 
 </section>
 
