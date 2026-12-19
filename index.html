@@ -229,6 +229,27 @@ footer {
         gap: 15px;
     }
 }
+
+/* Topographic homepage background */
+header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.22;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Cg fill='none' stroke='%239fc5b0' stroke-width='1.5'%3E%3Cpath d='M800 50 Q400 -100 420 200 T600 450 T800 750'/%3E%3Cpath d='M800 90 Q450 -50 460 200 T640 450 T800 690'/%3E%3Cpath d='M800 130 Q500 0 500 200 T680 450 T800 630'/%3E%3Cpath d='M800 170 Q550 50 540 200 T720 450 T800 570'/%3E%3Cpath d='M800 210 Q600 100 580 200 T760 450 T800 510'/%3E%3Cpath d='M800 10 Q350 -150 380 200 T560 450 T800 810'/%3E%3Cpath d='M800 -30 Q300 -200 340 200 T520 450 T800 870'/%3E%3Cpath d='M800 -70 Q250 -250 300 200 T480 450 T800 930'/%3E%3Cpath d='M800 -110 Q200 -300 260 200 T440 450 T800 990'/%3E%3C/g%3E%3C/svg%3E");
+    background-position: right center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 </style>
 </head>
 
