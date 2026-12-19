@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIS & Spatial Analysis | Sulana Spencer</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #0d171b;
+        color: #f1f2ed;
+        font-family: Arial, sans-serif;
+        line-height: 1.8;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 7%;
+        border-bottom: 1px solid #344643;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-family: Georgia, serif;
+        font-size: 26px;
+    }
+
+    nav a {
+        color: #f1f2ed;
+        text-decoration: none;
+        margin-left: 24px;
+    }
+
+    nav a:hover {
+        color: #a9c8b8;
+    }
+
+    header {
+        padding: 80px 8%;
+        background: linear-gradient(120deg, #0d171b, #203832);
+        border-bottom: 1px solid #344643;
+    }
+
+    .eyebrow {
+        color: #a9c8b8;
+        font-size: 13px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+        font-family: Georgia, serif;
+        font-weight: normal;
+        line-height: 1.3;
+    }
+
+    h1 {
+        font-size: clamp(38px, 5vw, 72px);
+        margin: 20px 0;
+    }
+
+    h2 {
+        font-size: 38px;
+        margin-bottom: 25px;
+    }
+
+    h3 {
+        font-size: 25px;
+        margin: 15px 0;
+    }
+
+    p {
+        color: #b5c5c8;
+    }
+
+    header p {
+        max-width: 850px;
+        font-size: 18px;
+    }
+
+    section {
+        padding: 65px 8%;
+        border-bottom: 1px solid #344643;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .technique-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .card {
+        background: #142229;
+        border: 1px solid #344643;
+        border-radius: 10px;
+        padding: 28px;
+        overflow: hidden;
+        transition: 0.25s;
+    }
+
+    .card:hover {
+        border-color: #a9c8b8;
+        transform: translateY(-4px);
+    }
+
+    .map-preview {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        background: #20332f;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #a9c8b8;
+        text-align: center;
+        font-size: 13px;
+        overflow: hidden;
+    }
+
+    .map-preview img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .button {
+        display: inline-block;
+        background: #b1cdbd;
+        color: #0d171b;
+        padding: 12px 22px;
+        margin: 15px 10px 0 0;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .button:hover {
+        background: #d0e3d8;
+    }
+
+    .tag {
+        display: inline-block;
+        background: #203832;
+        color: #a9c8b8;
+        padding: 5px 10px;
+        margin: 4px 3px 0 0;
+        border-radius: 4px;
+        font-size: 12px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 35px;
+        color: #a9c8b8;
+        font-size: 13px;
+    }
+
+    @media (max-width: 1000px) {
+        .grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 650px) {
+        .grid, .technique-grid {
+            grid-template-columns: 1fr;
+        }
+
+        nav a {
+            margin: 0 15px 0 0;
+        }
+
+        section, header {
+            padding: 45px 6%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Sulana Spencer</div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Me</a>
+        <a href="index.html#portfolio">Portfolio</a>
+    </div>
+</nav>
+
+<header>
+    <div class="eyebrow">01 / Academic Portfolio</div>
+
+    <h1>GIS & Spatial Analysis</h1>
+
+    <p>
+        A collection of academic GIS projects, cartographic
+        visualizations, and applied spatial analyses developed
+        through my upper-division coursework at UCLA.
+        These works explore environmental and human geography
+        through geospatial modeling, programming, and
+        spatial decision-making.
+    </p>
+
+    <a class="button" href="#projects">Major GIS Projects</a>
+    <a class="button" href="#techniques">Advanced Geospatial Techniques</a>
+</header>
+
+<section id="projects">
+
+    <div class="eyebrow">Applied Geospatial Research</div>
+    <h2>Major GIS Projects</h2>
+
+    <p>
+        Comprehensive academic investigations integrating
+        spatial data preparation, geoprocessing, cartographic
+        design, interpretation, and research reporting.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="map-preview">
+                Featured Map
+            </div>
+
+            <p class="eyebrow">GEOG 181A</p>
+
+            <h3>Investigating Pesticide Exposure Risk in Kern County</h3>
+
+            <p>
+                An individual investigation of agricultural
+                pesticide patterns, farmworker housing proximity,
+                and potential environmental vulnerability.
+            </p>
+
+            <span class="tag">Buffer Analysis</span>
+            <span class="tag">Spatial Overlay</span>
+            <span class="tag">Suitability Modeling</span>
+
+            <!-- Pesticide project link will be added here -->
+        </article>
+
+        <article class="card">
+            <div class="map-preview">
+                Featured Map
+            </div>
+
+            <p class="eyebrow">GEOG 181C</p>
+
+            <h3>Wildfire Risk Assessment and Emergency Planning Toolbox</h3>
+
+            <p>
+                A collaborative GIS programming project
+                examining wildfire hazards, emergency response,
+                and evacuation accessibility.
+            </p>
+
+            <span class="tag">Python</span>
+            <span class="tag">ArcPy</span>
+            <span class="tag">Network Analysis</span>
+
+            <!-- Wildfire project link will be added here -->
+        </article>
+
+        <article class="card">
+            <div class="map-preview">
+                Featured Map
+            </div>
+
+            <p class="eyebrow">GEOG 181B</p>
+
+            <h3>Spatial Analysis of Oil Wells and Their Impact in LA County</h3>
+
+            <p>
+                A collaborative investigation of oil drilling
+                infrastructure, modeled visibility, and
+                potential impacts on surrounding communities.
+            </p>
+
+            <span class="tag">Viewshed Analysis</span>
+            <span class="tag">3D Modeling</span>
+            <span class="tag">Spatial Analysis</span>
+
+            <!-- Oil wells project link will be added here -->
+        </article>
+
+    </div>
+
+</section>
+
+<section id="techniques">
+
+    <div class="eyebrow">Technical Applications</div>
+    <h2>Advanced Geospatial Techniques</h2>
+
+    <p>
+        Selected cartographic exercises and spatial models
+        demonstrating specialized GIS methods and their
+        applications to environmental and geographic questions.
+    </p>
+
+    <div class="technique-grid">
+
+        <article class="card">
+            <div class="map-preview">Map Preview</div>
+
+            <h3>Multiple Ring Buffer Analysis</h3>
+
+            <p>
+                Distance-based modeling of volcanic hazards
+                surrounding Tokyo, Japan.
+            </p>
+
+            <span class="tag">Proximity Analysis</span>
+            <span class="tag">Hazard Mapping</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>Viewshed Analysis</h3>
+
+            <p>
+                Terrain-based modeling of potential cellular
+                coverage and alternative coverage scenarios
+                across Los Angeles County.
+            </p>
+
+            <span class="tag">Geodesic Viewshed</span>
+            <span class="tag">Raster Analysis</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>Terrain Analysis</h3>
+
+            <p>
+                Elevation, shaded relief, slope, and aspect
+                modeling of the Santa Monica Mountains
+                National Recreation Area.
+            </p>
+
+            <span class="tag">DEM</span>
+            <span class="tag">Hillshade</span>
+            <span class="tag">Slope & Aspect</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>Watershed Analysis</h3>
+
+            <p>
+                Hydrologic modeling of drainage basins
+                and stream networks across the Tibetan Plateau.
+            </p>
+
+            <span class="tag">Hydrologic Modeling</span>
+            <span class="tag">DEM Analysis</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>3D Analysis</h3>
+
+            <p>
+                Three-dimensional campus visualization and
+                modeled sightline analysis at UCLA.
+            </p>
+
+            <span class="tag">3D GIS</span>
+            <span class="tag">Line of Sight</span>
+            <span class="tag">Interpolation</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>Network Analysis</h3>
+
+            <p>
+                Cooling center accessibility, facility
+                selection, and pedestrian route optimization
+                in the South Bay.
+            </p>
+
+            <span class="tag">Location-Allocation</span>
+            <span class="tag">Route Analysis</span>
+        </article>
+
+        <article class="card">
+            <div class="map-preview">Map Series Preview</div>
+
+            <h3>Suitability Analysis</h3>
+
+            <p>
+                Multi-criteria spatial modeling of potential
+                UCLA satellite campus locations using terrain,
+                wildfire hazard, and transit accessibility.
+            </p>
+
+            <span class="tag">Weighted Overlay</span>
+            <span class="tag">Raster Calculator</span>
+            <span class="tag">Suitability Modeler</span>
+        </article>
+
+    </div>
+
+</section>
+
+<footer>
+    <a class="button" href="index.html#portfolio">
+        Return to Portfolio
+    </a>
+
+    <p>© Sulana Spencer | Geospatial & Environmental Portfolio</p>
+</footer>
+
+</body>
+</html>
