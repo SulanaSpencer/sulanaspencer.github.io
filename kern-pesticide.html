@@ -1,1 +1,395 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesticide Exposure Risk | Sulana Spencer</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        background: #0d171b;
+        color: #f1f2ed;
+        font-family: Arial, sans-serif;
+        line-height: 1.8;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 6%;
+        border-bottom: 1px solid #30433f;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-family: Georgia, serif;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    nav a {
+        color: #f1f2ed;
+        text-decoration: none;
+        margin-left: 24px;
+    }
+
+    a:hover {
+        color: #afcbbb;
+    }
+
+    .hero {
+        padding: 85px 8%;
+        background: linear-gradient(120deg, #0d171b, #203b33);
+        border-bottom: 1px solid #30433f;
+    }
+
+    .eyebrow {
+        color: #afcbbb;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    h1, h2, h3 {
+        font-family: Georgia, serif;
+        font-weight: normal;
+        line-height: 1.25;
+    }
+
+    h1 {
+        font-size: clamp(36px, 5vw, 64px);
+        max-width: 1050px;
+        margin: 25px 0;
+    }
+
+    h2 {
+        font-size: 36px;
+        margin-top: 12px;
+    }
+
+    h3 {
+        font-size: 25px;
+    }
+
+    p {
+        color: #bdccce;
+        font-size: 17px;
+    }
+
+    .subtitle {
+        color: #afcbbb;
+        font-size: 19px;
+    }
+
+    section {
+        padding: 65px 8%;
+        border-bottom: 1px solid #30433f;
+    }
+
+    .overview {
+        max-width: 1150px;
+    }
+
+    .map-layout {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 45px;
+        align-items: start;
+    }
+
+    .map-image {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 6px;
+    }
+
+    .caption {
+        font-size: 13px;
+        color: #afcbbb;
+        margin-top: 12px;
+    }
+
+    .tag {
+        display: inline-block;
+        background: #203530;
+        color: #afcbbb;
+        padding: 8px 14px;
+        border-radius: 5px;
+        margin: 5px 5px 5px 0;
+        font-size: 14px;
+    }
+
+    .report-card {
+        background: #142329;
+        border: 1px solid #30433f;
+        border-radius: 10px;
+        padding: 35px;
+    }
+
+    .button {
+        display: inline-block;
+        background: #afcbbb;
+        color: #0d171b;
+        text-decoration: none;
+        padding: 13px 24px;
+        border-radius: 5px;
+        margin-top: 15px;
+        font-weight: 600;
+    }
+
+    .button:hover {
+        background: #d1e3d8;
+        color: #0d171b;
+    }
+
+    .back-link {
+        color: #afcbbb;
+        text-decoration: none;
+        font-size: 15px;
+    }
+
+    footer {
+        padding: 30px 8%;
+        color: #afcbbb;
+        font-size: 14px;
+    }
+
+    @media (max-width: 850px) {
+        .map-layout {
+            grid-template-columns: 1fr;
+        }
+
+        section {
+            padding: 45px 6%;
+        }
+
+        .hero {
+            padding: 55px 6%;
+        }
+
+        nav a {
+            margin-left: 12px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Sulana Spencer</div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Me</a>
+        <a href="index.html#portfolio">Portfolio</a>
+    </div>
+</nav>
+
+<header class="hero">
+
+    <a class="back-link" href="gis.html">
+        &larr; Back to GIS &amp; Spatial Analysis
+    </a>
+
+    <p class="eyebrow">
+        GEOG 181A / Individual Academic Project
+    </p>
+
+    <h1>
+        Investigating Pesticide Exposure Risk in Kern County
+    </h1>
+
+    <p class="subtitle">
+        Environmental Health · Spatial Analysis · Environmental Justice
+    </p>
+
+    <p>
+        Intermediate Geographic Information Systems<br>
+        University of California, Los Angeles (UCLA) | Fall 2025
+    </p>
+
+</header>
+
+<section>
+
+    <div class="eyebrow">Research Context</div>
+
+    <h2>Project Overview</h2>
+
+    <div class="overview">
+
+        <p>
+            This final project for Intermediate Geographic Information
+            Systems (GEOG 181A) examined spatial patterns of pesticide
+            use and environmental risk across Kern County, California,
+            one of the most agriculturally intensive regions in the state.
+            Using GIS-based spatial analysis, the investigation integrated
+            pesticide application data with geographic, demographic,
+            and environmental variables to identify areas of potential
+            exposure and environmental vulnerability.
+        </p>
+
+        <p>
+            Through a combination of choropleth mapping, spatial
+            overlays, proximity analysis, and suitability modeling
+            across a series of nine maps, the project explores regional
+            disparities in pesticide intensity and how environmental
+            factors intersect with land use, socioeconomic conditions,
+            and population distribution.
+        </p>
+
+        <p>
+            This investigation demonstrates the application of
+            geospatial technologies to environmental health concerns,
+            environmental justice, and data-informed decision-making.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="eyebrow">Selected Cartographic Output</div>
+
+    <h2>Featured Spatial Analysis</h2>
+
+    <div class="map-layout">
+
+        <div>
+
+            <a href="kern-pesticide-map.png"
+               target="_blank"
+               rel="noopener">
+
+                <img class="map-image"
+                     src="kern-pesticide-map.png"
+                     alt="Proximity of pesticide-use facilities to farmworker housing in Kern County">
+
+            </a>
+
+            <p class="caption">
+                Figure 1. One of nine maps developed for this
+                investigation. Click the map to view it at full size.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>
+                Proximity of Pesticide-Use Facilities to Farmworker Housing
+            </h3>
+
+            <p>
+                The featured map is one of nine developed as part
+                of this investigation into pesticide exposure risk
+                in Kern County. This analysis examines the proximity
+                of pesticide-use facilities to farmworker housing
+                by creating 5, 10, 15, and 20 km buffer zones around
+                housing locations and calculating the number of
+                facilities located within each distance range.
+            </p>
+
+            <p>
+                The map helps visualize where farmworker residential
+                communities are situated near concentrations of
+                pesticide-use facilities and highlights areas where
+                proximity may contribute to greater potential exposure.
+            </p>
+
+            <p>
+                The broader project combines this proximity analysis
+                with pesticide application data, agricultural workforce
+                characteristics, household income, facility density,
+                and suitability modeling to identify areas of
+                potentially elevated pesticide exposure risk across
+                Kern County.
+            </p>
+
+            <p class="caption">
+                Proximity is used as an indicator of potential
+                exposure rather than a direct measurement of
+                individual pesticide exposure.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="eyebrow">Geospatial Methodology</div>
+
+    <h2>Technical Skills &amp; Analytical Methods</h2>
+
+    <span class="tag">Multiple Ring Buffer Analysis</span>
+    <span class="tag">Spatial Overlay</span>
+    <span class="tag">Suitability Modeling</span>
+    <span class="tag">Choropleth Mapping</span>
+    <span class="tag">Proximity Analysis</span>
+    <span class="tag">Facility Density Analysis</span>
+    <span class="tag">Demographic Analysis</span>
+    <span class="tag">Spatial Data Integration</span>
+    <span class="tag">Cartographic Design</span>
+
+</section>
+
+<section>
+
+    <div class="eyebrow">Research Documentation</div>
+
+    <h2>Complete Research Report</h2>
+
+    <div class="report-card">
+
+        <h3>Investigating Pesticide Exposure Risk in Kern County</h3>
+
+        <p>
+            Access the complete academic research report, including
+            all nine maps, analytical methodology, results,
+            interpretation, and discussion.
+        </p>
+
+        <a class="button"
+           href="kern-pesticide-report.pdf"
+           target="_blank"
+           rel="noopener">
+
+            View Full Research Report &rarr;
+
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <a class="back-link" href="gis.html">
+        &larr; Return to GIS &amp; Spatial Analysis
+    </a>
+
+    <p>Sulana Spencer | Geospatial &amp; Environmental Portfolio</p>
+
+</footer>
+
+</body>
+</html>
+
