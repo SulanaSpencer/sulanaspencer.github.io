@@ -325,6 +325,23 @@ footer {
     border-color: #b4cdbd;
 }
 
+
+/* Align competencies with the profile sidebar */
+.about-grid { align-items: stretch; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.biography { display: flex; flex-direction: column; min-width: 0; }
+.biography .competencies { display: flex; flex-direction: column; flex: 1; margin-top: 32px; }
+.competencies h4 { margin-top: 0; }
+.skills-grid { flex: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; }
+.skill-card { display: flex; flex-direction: column; justify-content: center; padding: clamp(18px, 2vw, 30px); }
+.biography .skill-card p { margin: 6px 0; }
+@media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .skills-grid { grid-auto-rows: auto; }
+}
+@media (max-width: 650px) {
+    .skills-grid { grid-template-columns: 1fr; }
+}
+
 </style>
 </head>
 
@@ -494,10 +511,6 @@ footer {
                 <span class="skill">Biodiversity</span>
             </div>
 
-        </div>
-
-    </div>
-
 <div class="competencies">
     <h4>Technical Competencies</h4>
 
@@ -510,6 +523,7 @@ footer {
             <p>QGIS</p>
             <p>Google Earth Engine</p>
             <p>Python</p>
+            <p>JavaScript</p>
         </div>
         
         <div class="skill-card">
@@ -518,6 +532,7 @@ footer {
             <p>Spatial Statistics</p>
             <p>Geoprocessing</p>
             <p>Spatial Digitization</p>
+            <p>Georeferencing</p>
         </div>
 
         <div class="skill-card">
@@ -538,6 +553,10 @@ footer {
 
     </div>
 </div>
+
+        </div>
+
+    </div>
 
 </section>
 
